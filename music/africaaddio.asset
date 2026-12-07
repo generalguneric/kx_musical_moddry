@@ -298,3 +298,8 @@ music = {
 	file = "africaaddio/the_lone_star_forever.ogg"
 	volume = 1.25
 }
+music = {
+	name = "conquering_lion"
+	file = "africaaddio/conquering_lion.ogg"
+	volume = 1.25
+}

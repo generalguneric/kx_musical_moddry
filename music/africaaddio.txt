@@ -1315,3 +1315,26 @@ music = {
 		}
 	}
 }
+
+music = {
+	song = "conquering_lion"
+
+	chance = {
+		modifier = {
+			factor = 0
+			NOT = {
+				OR = {
+				tag = ETH
+				tag = JAM
+				}
+			}
+		}
+		modifier = {
+			factor = 20
+			OR = {
+				tag = ETH
+				tag = JAM
+			}
+		}
+	}
+}
