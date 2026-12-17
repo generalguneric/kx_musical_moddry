@@ -240,3 +240,8 @@ music = {
 	file = "o_helga_natt.ogg"
 	volume = 1.25
 }
+music = {
+	name = "carol_of_the_bells"
+	file = "christmas/carol_of_the_bells.ogg"
+	volume = 1.25
+}

@@ -1103,3 +1103,29 @@ music = {
 		}
 	}
 }
+
+
+music = {
+	song = "carol_of_the_bells"
+
+	chance = {
+		modifier = {
+			factor = 0
+			NOT = {
+				OR = {
+					tag = CHR
+					tag = UKR
+					tag = RUS
+				}
+			}
+		}
+		modifier = {
+			factor = 20
+			OR = {
+				tag = CHR
+				tag = UKR
+					tag = RUS
+			}		
+		}
+	}
+}
