@@ -404,3 +404,13 @@ music = {
 	file = "reichspaktradio/KX_der_machtigste_konig_im_luftrevier.ogg"
 	volume = 1.2
 }
+music = {
+	name = "paris_du_bist_die_schonste_stadt_der_welt"
+	file = "reichspaktradio/paris_du_bist_die_schonste_stadt_der_welt.ogg"
+	volume = 1.2
+}
+music = {
+	name = "deutsch_ist_die_saar"
+	file = "reichspaktradio/deutsch_ist_die_saar.ogg"
+	volume = 1.2
+}

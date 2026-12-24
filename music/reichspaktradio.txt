@@ -1191,6 +1191,38 @@ music = {
 		}
 	}
 }
+music = {
+	song = "deutsch_ist_die_saar"
+
+	chance = {
+		modifier = {
+			factor = 0
+			NOT = {
+				tag = GER
+			}
+		}
+		modifier = {
+			factor = 20
+			tag = GER	
+		}
+	}
+}
+music = {
+	song = "paris_du_bist_die_schonste_stadt_der_welt"
+
+	chance = {
+		modifier = {
+			factor = 0
+			NOT = {
+				tag = GER
+			}
+		}
+		modifier = {
+			factor = 20
+			tag = GER	
+		}
+	}
+}
 
 
 
